@@ -23,3 +23,6 @@ Customize rays:
 - supports standard and hi-res image representations (looks for '@2x' files)
 - supports multiple monitors
 
+Installation
+------------
+Open the .dmg file. Double-click the 'Rays.saver' file and select the installation location.
